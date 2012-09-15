@@ -1,1 +1,13 @@
-Welcome to the gt201 wiki!
+Материалы по теории игр
+-----------------------
+
+* [Задачник для тигров](raw/master/games_pset/new_game_ps_utf8.pdf)
+* Листки семинаров, [2 курс, экономика](raw/master/gt_seminars/gt11_seminars.pdf)
+* Листки семинаров, [2 курс, мировая экономика](raw/master/gt_seminars_mo/gt11_seminars_MO.pdf)
+
+Мелочи:
+* [Неофициальное объявление](raw/master/unofficial/unofficial.pdf)
+* [Названия стратегий](raw/master/names_of_strategies/strategies_names.pdf) в повторяющейся дилемме заключенного
+* [Равновесия с верами](raw/master/equila/equila.pdf) (SE, WSE, PBE...)
+* Принцип [одноразового отклонения](raw/master/osdp/osdp_utf8.pdf)
+* [Вычеркивание стратегий](raw/master/elimination/elimination.pdf) в динамических антагонистических играх
