@@ -3,7 +3,6 @@
 
 * [Задачник для тигров](raw/master/games_pset/new_game_ps_utf8.pdf)
 * Листки семинаров, [2 курс, экономика](raw/master/gt_seminars/gt11_seminars.pdf)
-* Листки семинаров, [2 курс, мировая экономика](raw/master/gt_seminars_mo/gt11_seminars_MO.pdf)
 * Лекции по [кооперативной теории игр](raw/master/coop_auction/coop_gt.pdf)
 * Лекции по [моделированию аукционов](raw/master/auction_theory/auct.pdf)
 * [Лекции В.Л. Шагина](https://github.com/bdemeshev/gt201/raw/master/hse_materials/shagin_lecture_notes.pdf) для 2 курса экономики, 2010
