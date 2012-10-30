@@ -7,9 +7,13 @@
 * Лекции по [моделированию аукционов](raw/master/auction_theory/auct.pdf)
 * [Лекции В.Л. Шагина](https://github.com/bdemeshev/gt201/raw/master/hse_materials/shagin_lecture_notes.pdf) для 2 курса экономики, 2010
 
-Мелочи:
+### Мелочи:
 * [Неофициальное объявление](raw/master/unofficial/unofficial.pdf)
 * [Названия стратегий](raw/master/names_of_strategies/strategies_names.pdf) в повторяющейся дилемме заключенного
 * [Равновесия с верами](raw/master/equila/equila.pdf) (SE, WSE, PBE...)
 * Принцип [одноразового отклонения](raw/master/osdp/osdp_utf8.pdf)
 * [Вычеркивание стратегий](raw/master/elimination/elimination.pdf) в динамических антагонистических играх
+
+
+## Лицензия
+Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
