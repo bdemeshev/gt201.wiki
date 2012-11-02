@@ -18,6 +18,9 @@
 * [International escalation and the dollar auction](http://ideas.repec.org/p/nwu/cmsems/650.html)
 * [Iterated Prisoner’s Dilemma contains strategies that dominate any evolutionary opponent](http://www.pnas.org/content/109/26/10409.full)
 * Winkler, Games people [don't play](http://www.math.dartmouth.edu/~pw/papers/gpdp.ps)
+* Rock–scissors–paper and the survival of the weakest
+* [Continuous colonel Blotto game](http://www.rand.org/pubs/research_memoranda/2006/RM408.pdf)
+
 
 
 ## Лицензия
