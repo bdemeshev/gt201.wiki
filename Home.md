@@ -17,6 +17,7 @@
 ### Интересные статьи
 * [International escalation and the dollar auction](http://ideas.repec.org/p/nwu/cmsems/650.html)
 * [Iterated Prisoner’s Dilemma contains strategies that dominate any evolutionary opponent](http://www.pnas.org/content/109/26/10409.full)
+* Winkler, Games people [don't play](http://www.math.dartmouth.edu/~pw/papers/gpdp.ps)
 
 
 ## Лицензия
