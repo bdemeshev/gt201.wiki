@@ -14,6 +14,10 @@
 * Принцип [одноразового отклонения](raw/master/osdp/osdp_utf8.pdf)
 * [Вычеркивание стратегий](raw/master/elimination/elimination.pdf) в динамических антагонистических играх
 
+### Интересные статьи
+* International escalation and the dollar auction
+* [Iterated Prisoner’s Dilemma contains strategies that dominate any evolutionary opponent](http://www.pnas.org/content/109/26/10409.full)
+
 
 ## Лицензия
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
