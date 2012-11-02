@@ -15,7 +15,7 @@
 * [Вычеркивание стратегий](raw/master/elimination/elimination.pdf) в динамических антагонистических играх
 
 ### Интересные статьи
-* International escalation and the dollar auction
+* [International escalation and the dollar auction](http://ideas.repec.org/p/nwu/cmsems/650.html)
 * [Iterated Prisoner’s Dilemma contains strategies that dominate any evolutionary opponent](http://www.pnas.org/content/109/26/10409.full)
 
 
