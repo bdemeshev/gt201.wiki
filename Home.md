@@ -30,6 +30,7 @@
 * Савватеев, [Теория игр для математиков](http://www.mccme.ru/ium/s04/games.html). Лекции НМУ.
 * Бремзен, Сонин, [Теория игр](http://www.nes.ru/~ksonin/games06.htm)
 * Коковин, [Лекции и другие материалы](http://www.math.nsc.ru/~mathecon/Kokovin/kokurs3.html)
+* Дагаев, [Теория игр](http://math-hse.info/2012-13/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B8%D0%B3%D1%80), 3 курс факультет политологии ВШЭ
 
 ## Лицензия
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
