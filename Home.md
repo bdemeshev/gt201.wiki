@@ -30,7 +30,6 @@
 * Савватеев, [Теория игр для математиков](http://www.mccme.ru/ium/s04/games.html). Лекции НМУ.
 * Бремзен, Сонин, [Теория игр](http://www.nes.ru/~ksonin/games06.htm)
 * Коковин, [Лекции и другие материалы](http://econom.nsu.ru/econom/index.php?work=show_items&amp;login=gamesge&amp;idx=244)
-* Губко, Новиков, Чхартишвили, [Элементы теории игр](http://www.mtas.ru/start/)
 
 ## Лицензия
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
