@@ -24,12 +24,12 @@
 ### Полезные ссылки
 * Замечательный [курс Йельского университета](http://oyc.yale.edu/economics/econ-159): видео и задачи к семинарам
 * Захаров, [Теория игр в общественных науках](http://www.polit-econ.ru/zakharov/teaching.html). Лекции, задачи.
-* Данилов, [Лекции по теориЯ игр](http://www.nes.ru/russian/research/abstracts/2002/Danilov-r.htm). Лекции магистерского уровня.
+* Данилов, [Лекции по теориЯ игр](http://www.nes.ru/dataupload/files/programs/econ/preprints/2002/GameTheory.pdf). Лекции магистерского уровня.
 * Николенко, [Разработка механизмов (mechanism design)](http://logic.pdmi.ras.ru/~sergey/index.php?page=auctions)
 * Шен, [Игры и стратегии с точки зрения математики](http://www.mccme.ru/free-books/). Учебник школьного уровня по мат. играм.
 * Савватеев, [Теория игр для математиков](http://www.mccme.ru/ium/s04/games.html). Лекции НМУ.
 * Бремзен, Сонин, [Теория игр](http://www.nes.ru/~ksonin/games06.htm)
-* Коковин, [Лекции и другие материалы](http://econom.nsu.ru/econom/index.php?work=show_items&amp;login=gamesge&amp;idx=244)
+* Коковин, [Лекции и другие материалы](http://www.math.nsc.ru/~mathecon/Kokovin/kokurs3.html)
 
 ## Лицензия
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
