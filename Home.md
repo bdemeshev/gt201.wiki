@@ -6,6 +6,7 @@
 * Лекции по [кооперативной теории игр](raw/master/coop_auction/coop_gt.pdf)
 * Лекции по [моделированию аукционов](raw/master/auction_theory/auct.pdf)
 * [Лекции В.Л. Шагина](https://github.com/bdemeshev/gt201/raw/master/hse_materials/shagin_lecture_notes.pdf) для 2 курса экономики, 2010
+* [Логи мирэк 2013](https://github.com/bdemeshev/gt201/wiki/mirek_log_2013)
 
 ### Мелочи:
 * [Неофициальное объявление](raw/master/unofficial/unofficial.pdf)
