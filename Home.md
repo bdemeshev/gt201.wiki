@@ -1,19 +1,19 @@
 Материалы по теории игр
 -----------------------
 
-* [Задачник для тигров](raw/master/games_pset/new_game_ps_utf8.pdf)
-* Листки семинаров, [2 курс, экономика](raw/master/gt_seminars/gt11_seminars.pdf)
-* Лекции по [кооперативной теории игр](raw/master/coop_auction/coop_gt.pdf)
-* Лекции по [моделированию аукционов](raw/master/auction_theory/auct.pdf)
+* [Задачник для тигров](https://github.com/bdemeshev/gt201/raw/master/games_pset/new_game_ps_utf8.pdf)
+* Листки семинаров, [2 курс, экономика](https://github.com/bdemeshev/gt201/raw/master/gt_seminars/gt11_seminars.pdf)
+* Лекции по [кооперативной теории игр](https://github.com/bdemeshev/gt201/raw/master/coop_auction/coop_gt.pdf)
+* Лекции по [моделированию аукционов](https://github.com/bdemeshev/gt201/raw/master/auction_theory/auct.pdf)
 * [Лекции В.Л. Шагина](https://github.com/bdemeshev/gt201/raw/master/hse_materials/shagin_lecture_notes.pdf) для 2 курса экономики, 2010
 * [Логи мирэк 2013](https://github.com/bdemeshev/gt201/wiki/mirek_log_2013)
 
 ### Мелочи:
-* [Неофициальное объявление](raw/master/unofficial/unofficial.pdf)
-* [Названия стратегий](raw/master/names_of_strategies/strategies_names.pdf) в повторяющейся дилемме заключенного
-* [Равновесия с верами](raw/master/equila/equila.pdf) (SE, WSE, PBE...)
-* Принцип [одноразового отклонения](raw/master/osdp/osdp_utf8.pdf)
-* [Вычеркивание стратегий](raw/master/elimination/elimination.pdf) в динамических антагонистических играх
+* [Неофициальное объявление](https://github.com/bdemeshev/gt201/raw/master/unofficial/unofficial.pdf)
+* [Названия стратегий](https://github.com/bdemeshev/gt201/raw/master/names_of_strategies/strategies_names.pdf) в повторяющейся дилемме заключенного
+* [Равновесия с верами](https://github.com/bdemeshev/gt201/raw/master/equila/equila.pdf) (SE, WSE, PBE...)
+* Принцип [одноразового отклонения](https://github.com/bdemeshev/gt201/raw/master/osdp/osdp_utf8.pdf)
+* [Вычеркивание стратегий](https://github.com/bdemeshev/gt201/raw/master/elimination/elimination.pdf) в динамических антагонистических играх
 
 ### Интересные статьи
 * [International escalation and the dollar auction](http://ideas.repec.org/p/nwu/cmsems/650.html)
