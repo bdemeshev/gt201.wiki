@@ -22,6 +22,7 @@
 * Rock–scissors–paper and the survival of the weakest
 * [Continuous colonel Blotto game](http://www.rand.org/pubs/research_memoranda/2006/RM408.pdf)
 * Haiyun Chen, [Drawing Game Trees with TikZ](http://www.sfu.ca/~haiyunc/notes/Game_Trees_with_TikZ.pdf) 
+* Haris Aziz, Simon Mackenzie, [Делёжка золота для 4-х игроков](http://arxiv.org/abs/1508.05143)
 
 ### Полезные ссылки
 * Замечательный [курс Йельского университета](http://oyc.yale.edu/economics/econ-159): видео и задачи к семинарам
