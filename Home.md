@@ -1,7 +1,7 @@
 Материалы по теории игр
 -----------------------
 
-* [Задачник для тигров](https://github.com/bdemeshev/gt201/raw/master/games_pset/new_game_ps_utf8.pdf)
+* [Задачник для тигров](https://github.com/bdemeshev/games_pset)
 * Листки семинаров, [2 курс, экономика](https://github.com/bdemeshev/gt201/raw/master/gt_seminars/gt11_seminars.pdf)
 * Лекции по [кооперативной теории игр](https://github.com/bdemeshev/gt201/raw/master/coop_auction/coop_gt.pdf)
 * Лекции по [моделированию аукционов](https://github.com/bdemeshev/gt201/raw/master/auction_theory/auct.pdf)
